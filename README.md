@@ -306,6 +306,7 @@ This repo is a part of my journey to:
 | [0264-ugly-number-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0264-ugly-number-ii/) | Medium |
 | [0279-perfect-squares](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0279-perfect-squares/) | Medium |
 | [0319-bulb-switcher](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
+| [0342-power-of-four](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0342-power-of-four/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0445-add-two-numbers-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
 | [0486-predict-the-winner](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0486-predict-the-winner) |
@@ -475,6 +476,7 @@ This repo is a part of my journey to:
 | ------- | ------- |
 | [0206-reverse-linked-list](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0342-power-of-four](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0342-power-of-four/) | Easy |
 | [0486-predict-the-winner](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0486-predict-the-winner) |
 ## Game Theory
 | Problem Name | Difficulty |
@@ -493,6 +495,7 @@ This repo is a part of my journey to:
 | [0089-gray-code](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0089-gray-code/) | Medium |
 | [0090-subsets-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0136-single-number](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0136-single-number/) | Easy |
+| [0342-power-of-four](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0342-power-of-four/) | Easy |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0957-prison-cells-after-n-days](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0957-prison-cells-after-n-days/) | Medium |
 | [2527-find-xor-beauty-of-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2527-find-xor-beauty-of-array/) | Medium |
