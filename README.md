@@ -71,6 +71,7 @@ This repo is a part of my journey to:
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0134-gas-station/) | Medium |
 | [0135-candy](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0135-candy) |
+| [0136-single-number](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0136-single-number/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
@@ -476,6 +477,7 @@ This repo is a part of my journey to:
 | ------- | ------- |
 | [0089-gray-code](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0089-gray-code/) | Medium |
 | [0090-subsets-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
+| [0136-single-number](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0136-single-number/) | Easy |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0957-prison-cells-after-n-days](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0957-prison-cells-after-n-days/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
