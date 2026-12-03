@@ -187,6 +187,7 @@ This repo is a part of my journey to:
 | [0515-find-largest-value-in-each-tree-row](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0897-increasing-order-search-tree](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [0988-smallest-string-starting-from-leaf](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0988-smallest-string-starting-from-leaf) |
+| [1028-recover-a-tree-from-preorder-traversal](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1028-recover-a-tree-from-preorder-traversal/) | Hard |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -196,6 +197,7 @@ This repo is a part of my journey to:
 | [0515-find-largest-value-in-each-tree-row](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0897-increasing-order-search-tree](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [0988-smallest-string-starting-from-leaf](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0988-smallest-string-starting-from-leaf) |
+| [1028-recover-a-tree-from-preorder-traversal](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1028-recover-a-tree-from-preorder-traversal/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/itsjayeshk/leetcode-solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -217,6 +219,7 @@ This repo is a part of my journey to:
 | [0515-find-largest-value-in-each-tree-row](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0897-increasing-order-search-tree](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [0988-smallest-string-starting-from-leaf](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0988-smallest-string-starting-from-leaf) |
+| [1028-recover-a-tree-from-preorder-traversal](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1028-recover-a-tree-from-preorder-traversal/) | Hard |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -253,6 +256,7 @@ This repo is a part of my journey to:
 | [0567-permutation-in-string](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0567-permutation-in-string/) | Medium |
 | [0949-largest-time-for-given-digits](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0949-largest-time-for-given-digits) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0988-smallest-string-starting-from-leaf) |
+| [1028-recover-a-tree-from-preorder-traversal](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1028-recover-a-tree-from-preorder-traversal/) | Hard |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
