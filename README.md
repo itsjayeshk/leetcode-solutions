@@ -321,6 +321,7 @@ This repo is a part of my journey to:
 | [0013-roman-to-integer](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0043-multiply-strings](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0048-rotate-image/) | Medium |
+| [0050-powx-n](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0050-powx-n/) | Medium |
 | [0089-gray-code](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0089-gray-code/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0258-add-digits](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0258-add-digits/) | Easy |
@@ -505,6 +506,7 @@ This repo is a part of my journey to:
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0050-powx-n](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0050-powx-n/) | Medium |
 | [0206-reverse-linked-list](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0342-power-of-four](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0342-power-of-four/) | Easy |
