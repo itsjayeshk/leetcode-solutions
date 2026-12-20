@@ -101,6 +101,7 @@ This repo is a part of my journey to:
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2105-watering-plants-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2105-watering-plants-ii/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2348-number-of-zero-filled-subarrays](https://github.com/itsjayeshk/leetcode-solutions/tree/master/2348-number-of-zero-filled-subarrays) |
@@ -294,6 +295,7 @@ This repo is a part of my journey to:
 | [0897-increasing-order-search-tree](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2211-count-collisions-on-a-road](https://github.com/itsjayeshk/leetcode-solutions/tree/master/2211-count-collisions-on-a-road) |
 ## Sorting
 | Problem Name | Difficulty |
@@ -499,6 +501,7 @@ This repo is a part of my journey to:
 | [0496-next-greater-element-i](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
