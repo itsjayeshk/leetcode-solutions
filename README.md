@@ -108,6 +108,7 @@ This repo is a part of my journey to:
 | [2105-watering-plants-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2105-watering-plants-ii/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2348-number-of-zero-filled-subarrays](https://github.com/itsjayeshk/leetcode-solutions/tree/master/2348-number-of-zero-filled-subarrays) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [2456-most-popular-video-creator](https://github.com/itsjayeshk/leetcode-solutions/tree/master/2456-most-popular-video-creator) |
 | [2527-find-xor-beauty-of-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2527-find-xor-beauty-of-array/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
@@ -567,6 +568,7 @@ This repo is a part of my journey to:
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0957-prison-cells-after-n-days](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0957-prison-cells-after-n-days/) | Medium |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [2527-find-xor-beauty-of-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2527-find-xor-beauty-of-array/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [3821-find-nth-smallest-integer-with-k-one-bits](https://github.com/itsjayeshk/leetcode-solutions/tree/master/3821-find-nth-smallest-integer-with-k-one-bits) |
