@@ -103,6 +103,7 @@ This repo is a part of my journey to:
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2105-watering-plants-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2105-watering-plants-ii/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -408,6 +409,7 @@ This repo is a part of my journey to:
 | ------- | ------- |
 | [0949-largest-time-for-given-digits](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0949-largest-time-for-given-digits) |
 | [1291-sequential-digits](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1291-sequential-digits) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 ## Database
 | Problem Name | Difficulty |
@@ -516,6 +518,7 @@ This repo is a part of my journey to:
 | [0090-subsets-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0949-largest-time-for-given-digits](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0949-largest-time-for-given-digits) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0988-smallest-string-starting-from-leaf) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
 | [2178-maximum-split-of-positive-even-integers](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2178-maximum-split-of-positive-even-integers/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -563,6 +566,7 @@ This repo is a part of my journey to:
 | [0342-power-of-four](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0342-power-of-four/) | Easy |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0957-prison-cells-after-n-days](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0957-prison-cells-after-n-days/) | Medium |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
 | [2527-find-xor-beauty-of-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2527-find-xor-beauty-of-array/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [3821-find-nth-smallest-integer-with-k-one-bits](https://github.com/itsjayeshk/leetcode-solutions/tree/master/3821-find-nth-smallest-integer-with-k-one-bits) |
