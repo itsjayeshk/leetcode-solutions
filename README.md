@@ -191,6 +191,7 @@ This repo is a part of my journey to:
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/itsjayeshk/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/itsjayeshk/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/itsjayeshk/leetcode-solutions/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/itsjayeshk/leetcode-solutions/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/itsjayeshk/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
@@ -288,6 +289,7 @@ This repo is a part of my journey to:
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3210-find-the-encrypted-string](https://github.com/itsjayeshk/leetcode-solutions/tree/master/3210-find-the-encrypted-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/itsjayeshk/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/itsjayeshk/leetcode-solutions/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/itsjayeshk/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
