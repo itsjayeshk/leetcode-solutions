@@ -352,6 +352,7 @@ This repo is a part of my journey to:
 | [1979-find-greatest-common-divisor-of-array](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2178-maximum-split-of-positive-even-integers](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2178-maximum-split-of-positive-even-integers/) | Medium |
 | [2348-number-of-zero-filled-subarrays](https://github.com/itsjayeshk/leetcode-solutions/tree/master/2348-number-of-zero-filled-subarrays) |
+| [2396-strictly-palindromic-number](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2527-find-xor-beauty-of-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2527-find-xor-beauty-of-array/) | Medium |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 | [3360-stone-removal-game](https://github.com/itsjayeshk/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
@@ -458,6 +459,7 @@ This repo is a part of my journey to:
 | [1346-check-if-n-and-its-double-exist](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2105-watering-plants-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2105-watering-plants-ii/) | Medium |
+| [2396-strictly-palindromic-number](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/itsjayeshk/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/itsjayeshk/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/itsjayeshk/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -646,6 +648,7 @@ This repo is a part of my journey to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
+| [2396-strictly-palindromic-number](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
