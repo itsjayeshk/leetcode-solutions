@@ -98,6 +98,7 @@ This repo is a part of my journey to:
 | [1346-check-if-n-and-its-double-exist](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [1402-reducing-dishes](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1402-reducing-dishes/) | Hard |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1732-find-the-highest-altitude](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
@@ -145,6 +146,7 @@ This repo is a part of my journey to:
 | [0486-predict-the-winner](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0486-predict-the-winner) |
 | [0788-rotated-digits](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0788-rotated-digits) |
 | [1049-last-stone-weight-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
+| [1402-reducing-dishes](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1402-reducing-dishes/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2597-the-number-of-beautiful-subsets](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2597-the-number-of-beautiful-subsets/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/itsjayeshk/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -329,6 +331,7 @@ This repo is a part of my journey to:
 | [0948-bag-of-tokens](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0948-bag-of-tokens) |
 | [1288-remove-covered-intervals](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1288-remove-covered-intervals) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1402-reducing-dishes](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1402-reducing-dishes/) | Hard |
 | [2456-most-popular-video-creator](https://github.com/itsjayeshk/leetcode-solutions/tree/master/2456-most-popular-video-creator) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2597-the-number-of-beautiful-subsets/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/itsjayeshk/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -505,6 +508,7 @@ This repo is a part of my journey to:
 | [0316-remove-duplicate-letters](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0316-remove-duplicate-letters) |
 | [0948-bag-of-tokens](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0948-bag-of-tokens) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [1402-reducing-dishes](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1402-reducing-dishes/) | Hard |
 | [1414-find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1414-find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
