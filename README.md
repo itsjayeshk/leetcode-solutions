@@ -282,6 +282,7 @@ This repo is a part of my journey to:
 | [0387-first-unique-character-in-a-string](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0567-permutation-in-string/) | Medium |
+| [0592-fraction-addition-and-subtraction](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0592-fraction-addition-and-subtraction/) | Medium |
 | [0949-largest-time-for-given-digits](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0949-largest-time-for-given-digits) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1028-recover-a-tree-from-preorder-traversal/) | Hard |
@@ -362,6 +363,7 @@ This repo is a part of my journey to:
 | [0380-insert-delete-getrandom-o1](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0445-add-two-numbers-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
 | [0486-predict-the-winner](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0486-predict-the-winner) |
+| [0592-fraction-addition-and-subtraction](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0592-fraction-addition-and-subtraction/) | Medium |
 | [0788-rotated-digits](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0788-rotated-digits) |
 | [0957-prison-cells-after-n-days](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0957-prison-cells-after-n-days/) | Medium |
 | [1414-find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1414-find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k) |
@@ -489,6 +491,7 @@ This repo is a part of my journey to:
 | [0068-text-justification](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0068-text-justification/) | Hard |
 | [0258-add-digits](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0258-add-digits/) | Easy |
 | [0289-game-of-life](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0289-game-of-life) |
+| [0592-fraction-addition-and-subtraction](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0592-fraction-addition-and-subtraction/) | Medium |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [2022-convert-1d-array-into-2d-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 | [2105-watering-plants-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2105-watering-plants-ii/) | Medium |
@@ -707,4 +710,12 @@ This repo is a part of my journey to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0592-fraction-addition-and-subtraction](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0592-fraction-addition-and-subtraction/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0592-fraction-addition-and-subtraction](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0592-fraction-addition-and-subtraction/) | Medium |
 <!---LeetCode Topics End-->
