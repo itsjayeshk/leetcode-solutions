@@ -148,6 +148,7 @@ This repo is a part of my journey to:
 | [0788-rotated-digits](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0788-rotated-digits) |
 | [1049-last-stone-weight-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
 | [1402-reducing-dishes](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1402-reducing-dishes/) | Hard |
+| [1411-number-of-ways-to-paint-n-3-grid](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1411-number-of-ways-to-paint-n-3-grid/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2597-the-number-of-beautiful-subsets](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2597-the-number-of-beautiful-subsets/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/itsjayeshk/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -718,4 +719,8 @@ This repo is a part of my journey to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0592-fraction-addition-and-subtraction](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0592-fraction-addition-and-subtraction/) | Medium |
+## Graph Coloring
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1411-number-of-ways-to-paint-n-3-grid](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1411-number-of-ways-to-paint-n-3-grid/) | Hard |
 <!---LeetCode Topics End-->
