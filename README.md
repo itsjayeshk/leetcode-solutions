@@ -441,6 +441,7 @@ This repo is a part of my journey to:
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0175-combine-two-tables](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0175-combine-two-tables/) | Easy |
 | [0176-second-highest-salary](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0177-nth-highest-salary) |
 | [0184-department-highest-salary](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0184-department-highest-salary/) | Medium |
