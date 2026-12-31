@@ -102,6 +102,7 @@ This repo is a part of my journey to:
 | [1357-apply-discount-every-n-orders](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1402-reducing-dishes](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1402-reducing-dishes/) | Hard |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
+| [1590-make-sum-divisible-by-p](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -196,6 +197,7 @@ This repo is a part of my journey to:
 | [0957-prison-cells-after-n-days](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0957-prison-cells-after-n-days/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1357-apply-discount-every-n-orders](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [1590-make-sum-divisible-by-p](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2456-most-popular-video-creator](https://github.com/itsjayeshk/leetcode-solutions/tree/master/2456-most-popular-video-creator) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2597-the-number-of-beautiful-subsets/) | Medium |
@@ -641,6 +643,7 @@ This repo is a part of my journey to:
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+| [1590-make-sum-divisible-by-p](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
 | [3904-smallest-stable-index-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/main/3904-smallest-stable-index-ii/) | Medium |
