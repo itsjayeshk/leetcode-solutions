@@ -95,6 +95,7 @@ This repo is a part of my journey to:
 | [0949-largest-time-for-given-digits](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0949-largest-time-for-given-digits) |
 | [0957-prison-cells-after-n-days](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0957-prison-cells-after-n-days/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
+| [1200-minimum-absolute-difference](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1288-remove-covered-intervals) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -341,6 +342,7 @@ This repo is a part of my journey to:
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0948-bag-of-tokens](https://github.com/itsjayeshk/leetcode-solutions/tree/master/0948-bag-of-tokens) |
+| [1200-minimum-absolute-difference](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1288-remove-covered-intervals](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1288-remove-covered-intervals) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1402-reducing-dishes](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1402-reducing-dishes/) | Hard |
