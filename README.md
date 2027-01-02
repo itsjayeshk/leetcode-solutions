@@ -200,6 +200,7 @@ This repo is a part of my journey to:
 | [1346-check-if-n-and-its-double-exist](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1357-apply-discount-every-n-orders](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1590-make-sum-divisible-by-p](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1590-make-sum-divisible-by-p/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2456-most-popular-video-creator](https://github.com/itsjayeshk/leetcode-solutions/tree/master/2456-most-popular-video-creator) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/itsjayeshk/leetcode-solutions/tree/main/2597-the-number-of-beautiful-subsets/) | Medium |
@@ -300,6 +301,7 @@ This repo is a part of my journey to:
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/itsjayeshk/leetcode-solutions/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/itsjayeshk/leetcode-solutions/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
